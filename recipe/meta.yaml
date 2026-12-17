@@ -3,7 +3,7 @@
 
 package:
   name: r-clustercons
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d840cef46da3037ac7b61d604b0989d681cfe392248abeaa88de957531333ecc
 
 build:
-  number: 3
+  number: 4
   noarch: generic
   rpaths:
     - lib/R/lib/
